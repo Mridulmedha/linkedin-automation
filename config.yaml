@@ -1,0 +1,51 @@
+browser:
+  headless: false
+  userDataDir: "./browser-data"
+  viewport:
+    width: 1920
+    height: 1080
+
+rate_limits:
+  max_daily_connections: 50
+  max_daily_messages: 30
+  connection_delay:
+    min: 30
+    max: 120
+  message_delay:
+    min: 60
+    max: 180
+
+search:
+  job_title: "Software Engineer"
+  location: "United States"
+  keywords: []
+  max_results: 100
+
+stealth:
+  random_mouse_movement: true
+  typing_simulation: true
+  random_scrolling: true
+  hover_behavior: true
+  activity_scheduling: true
+  typing_delay:
+    min: 50
+    max: 200
+  scroll_delay:
+    min: 500
+    max: 2000
+
+database:
+  path: "./data/linkedin.db"
+
+logging:
+  level: "info"
+  file: "./logs/automation.log"
+
+schedule:
+  work_hours_start: 9
+  work_hours_end: 17
+  work_days: [1, 2, 3, 4, 5]
+
+messages:
+  connection_template: "Hi {{.Name}}, I noticed your work in {{.Company}}. I'd love to connect!"
+  follow_up_template: "Thanks for connecting! I'm interested in learning more about your experience in {{.Field}}."
